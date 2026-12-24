@@ -1,0 +1,33 @@
+# Local environments and packaging
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Keep local experiments, responses and credentials out of Git.
+data/
+outputs/
+runs/
+paper_results/
+raw_responses/
+*.csv
+!src/metacog_bench/tasks/two_arm/schedules/setting[123].csv
+*.jsonl
+*.parquet
+*.log
+*.env
+.env.*
+*credentials*
+*secrets*
+*.pem
+*.key
+local_adapter.py
+local_config.*
+human_reference.json

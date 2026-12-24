@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metacog-bench"
+version = "0.2.0"
+description = "Provider-independent bandit tasks, metacognitive prompts, and two-arm cognitive-model fitting"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://thinking-with-metacognition.pages.dev/"
+Repository = "https://github.com/liguilong3/thinking-with-metacognition"
+
+[project.scripts]
+metacog-bench = "metacog_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"metacog_bench" = ["report.css", "report.js"]
+"metacog_bench.tasks.two_arm" = ["schedules/setting[123].csv"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.format]
+# Keep the original task implementations and reference analysis intact.
+exclude = ["src/metacog_bench/tasks/**/*.py", "src/metacog_bench/paper_two_arm.py"]
+
+[tool.ruff.lint.per-file-ignores]
+# Preserve the import and export order of the archived task modules.
+"src/metacog_bench/tasks/**/*.py" = ["I001", "RUF022"]

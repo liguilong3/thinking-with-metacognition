@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200" role="img" aria-label="Thinking with Metacognition">
+  <title>Thinking with Metacognition · 04B / B</title>
+  <desc>The solid dot marks a value judgment. The green path leads to the monitoring signal. The purple path uses that signal to guide action.</desc>
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" id="basel" x1="-81" y1="159" x2="-48" y2="40">
+      <stop stop-color="#137570"/>
+      <stop offset=".70" stop-color="#2ba193"/>
+      <stop offset="1" stop-color="#199884"/>
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="baser" x1="-48" y1="40" x2="-78" y2="155">
+      <stop stop-color="#8961bc"/>
+      <stop offset=".68" stop-color="#6c48a2"/>
+      <stop offset="1" stop-color="#5d3e94"/>
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="foldl" x1="-44" y1="36" x2="0" y2="92">
+      <stop stop-color="#1a9985"/>
+      <stop offset=".32" stop-color="#137f76"/>
+      <stop offset="1" stop-color="#185158"/>
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="foldr" x1="-44" y1="36" x2="0" y2="92">
+      <stop stop-color="#8961bc"/>
+      <stop offset=".32" stop-color="#67479a"/>
+      <stop offset="1" stop-color="#40275f"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(116 0)" fill="#25203c">
+    <g id="monitoring-path">
+      <path d="M-96 138H-82.2C-71 138 -66 132 -66 120.5V61.4C-66 43.5 -57.4 33 -43.5 33C-26.5 33 -20 60 0 78.5V103.5C-16.7 103.5 -29 80.5 -37.5 71.6C-41 68 -43.5 69.1 -43.5 75V120.5C-43.5 146.2 -57.5 160 -82.2 160H-96Z" fill="url(#basel)"/>
+      <path d="M-66 61.4C-66 43.5 -57.4 33 -43.5 33C-26.5 33 -20 60 0 78.5V103.5C-16.7 103.5 -29 80.5 -37.5 71.6C-46 62.8 -54 59.4 -66 61.4Z" fill="url(#foldl)"/>
+    </g>
+    <g id="control-path" transform="scale(-1 1)">
+      <path d="M-106.6 138H-82.2C-71 138 -66 132 -66 120.5V61.4C-66 43.5 -57.4 33 -43.5 33C-26.5 33 -20 60 0 78.5V103.5C-16.7 103.5 -29 80.5 -37.5 71.6C-41 68 -43.5 69.1 -43.5 75V120.5C-43.5 146.2 -57.5 160 -82.2 160H-106.6Z" fill="url(#baser)"/>
+      <path d="M-66 61.4C-66 43.5 -57.4 33 -43.5 33C-26.5 33 -20 60 0 78.5V103.5C-16.7 103.5 -29 80.5 -37.5 71.6C-46 62.8 -54 59.4 -66 61.4Z" fill="url(#foldr)"/>
+    </g>
+    <circle cx="-96" cy="149" r="14.6"/>
+    <path d="M91.9 130.5C100.7 137.8 111.3 144.2 111.3 149C111.3 153.8 100.7 160.2 91.9 167.5" fill="none" stroke="#5d3e94" stroke-width="15.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M0 102.5V121.4" stroke="#25203c" stroke-width="5.562"/>
+    <g id="model" transform="translate(0 137.8)">
+      <rect x="-30.8" y="-7.6" width="61.6" height="15.2" rx="4.5"/>
+      <rect x="-27" y="-19.4" width="54" height="38.8" rx="15.4"/>
+      <path d="M-10.75 -4.55V4.55 M10.75 -4.55V4.55" stroke="white" stroke-width="7.7" stroke-linecap="round"/>
+    </g>
+    <g id="monitoring-signal" transform="translate(0 90.5)">
+      <circle r="18.8"/>
+      <circle r="13.55" fill="white"/>
+      <circle r="7.9"/>
+    </g>
+  </g>
+</svg>
