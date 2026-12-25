@@ -160,7 +160,7 @@ The four-arm example runs ten blocks. The five-arm example uses the ten matched 
 If you find this work useful in your research, please consider citing our [paper](https://arxiv.org/abs/2612.40806).
 
 ```bibtex
-@misc{li2026thinkingmetacognitionrebalancedexplorationexploitation,
+@misc{li2026metacognition,
       title={Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs},
       author={Guilong Li and Qionghua Liao and Yihong Tang and Junlin He and Binyu Yang and Chunyu Wei and Yuhuan Lu and Lijun Sun and Wei Ma},
       year={2026},
