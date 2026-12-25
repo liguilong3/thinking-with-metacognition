@@ -155,7 +155,21 @@ The four-arm example runs ten blocks. The five-arm example uses the ten matched 
 
 [Metrics](docs/metrics.md) · [Output files](docs/data_format.md) · [Validation](docs/validation.md)
 
-<!-- Citation -->
+## Citation
+
+If you find this work useful in your research, please consider citing our [paper](https://arxiv.org/abs/2612.40806).
+
+```bibtex
+@misc{li2026thinkingmetacognitionrebalancedexplorationexploitation,
+      title={Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs},
+      author={Guilong Li and Qionghua Liao and Yihong Tang and Junlin He and Binyu Yang and Chunyu Wei and Yuhuan Lu and Lijun Sun and Wei Ma},
+      year={2026},
+      eprint={2612.40806},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.40806},
+}
+```
 
 ---
 
